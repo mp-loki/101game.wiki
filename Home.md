@@ -1,6 +1,6 @@
 # 101 Card Game
 
-101 game is a variation of MauMau game, popular in Ukraine and Russia. Kids often call in 'Bridge', but it has nothing to o with a real bridge game.
+101 game is a variation of MauMau game, popular in Ukraine and Russia. Kids often call it 'Bridge', but it has nothing to o with a real bridge game.
 
 Each player gets 4 cards at the beginning of each deal. Then the first card from deck is put in discard. Players go one by one, taking cards from a deck and putting them in discard. 
 The goal is to get rid of all cards in hand.
